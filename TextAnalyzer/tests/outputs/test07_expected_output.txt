@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test07_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  205
+Characters (no spaces):    163
+Alphabetic Words:          43
+Numeric Tokens:            0
+Sentences:                 5
+Avg. Sentence Length:      8.60 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       51
+Flesch Reading Ease:       97.77 / 100 (Very Easy)
+Flesch-Kincaid Grade:      1.76
+Unique Words:              28
+Vocabulary Richness (TTR): 65.12%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 good (2), food (1), service (1), never (1), felt (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          "good" (+1), "not bad" (+1, negated), "not awful" (+1, negated), "cannot hate" (+1, negated)
+Negative Signals:          "not good" (-1, negated), "never felt happy" (-1, negated), "hardly helpful" (-1, negated), "not love" (-1, negated)
+Net Sentiment Score:       +0 (NEUTRAL)

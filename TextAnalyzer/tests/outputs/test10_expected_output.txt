@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test10_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  63
+Characters (no spaces):    53
+Alphabetic Words:          11
+Numeric Tokens:            0
+Sentences:                 6
+Avg. Sentence Length:      1.83 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       14
+Flesch Reading Ease:       97.30 / 100 (Very Easy)
+Flesch-Kincaid Grade:      0.14
+Unique Words:              10
+Vocabulary Richness (TTR): 90.91%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 wow (1), really (1), true (1), amazing (1), great (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          "amazing" (+1), "great" (+1)
+Negative Signals:          None
+Net Sentiment Score:       +2 (POSITIVE)

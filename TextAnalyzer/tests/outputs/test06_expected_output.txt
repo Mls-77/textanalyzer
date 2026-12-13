@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test06_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  72
+Characters (no spaces):    61
+Alphabetic Words:          12
+Numeric Tokens:            0
+Sentences:                 2
+Avg. Sentence Length:      6.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       15
+Flesch Reading Ease:       95.00 / 100 (Very Easy)
+Flesch-Kincaid Grade:      1.50
+Unique Words:              12
+Vocabulary Richness (TTR): 100.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 well (1), sure (1), maybe (1), later (1), wait (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          None
+Negative Signals:          None
+Net Sentiment Score:       +0 (NEUTRAL)

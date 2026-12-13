@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test04_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  115
+Characters (no spaces):    94
+Alphabetic Words:          22
+Numeric Tokens:            0
+Sentences:                 3
+Avg. Sentence Length:      7.33 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       26
+Flesch Reading Ease:       99.41 / 100 (Very Easy)
+Flesch-Kincaid Grade:      1.22
+Unique Words:              20
+Vocabulary Richness (TTR): 90.91%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 brown (1), met (1), green (1), u.s. (1), yesterday (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          None
+Negative Signals:          None
+Net Sentiment Score:       +0 (NEUTRAL)

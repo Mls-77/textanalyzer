@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test08_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  87
+Characters (no spaces):    71
+Alphabetic Words:          17
+Numeric Tokens:            0
+Sentences:                 1
+Avg. Sentence Length:      17.00 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       23
+Flesch Reading Ease:       75.12 / 100 (Fairly Easy)
+Flesch-Kincaid Grade:      7.00
+Unique Words:              14
+Vocabulary Richness (TTR): 82.35%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 text (1), capital (1), letters (1), punctuation (1), just (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          None
+Negative Signals:          None
+Net Sentiment Score:       +0 (NEUTRAL)

@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test02_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  0
+Characters (no spaces):    0
+Alphabetic Words:          0
+Numeric Tokens:            0
+Sentences:                 0
+Avg. Sentence Length:      N/A
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       0
+Flesch Reading Ease:       N/A
+Flesch-Kincaid Grade:      N/A
+Unique Words:              0
+Vocabulary Richness (TTR): 0.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 None
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          None
+Negative Signals:          None
+Net Sentiment Score:       +0 (NEUTRAL)

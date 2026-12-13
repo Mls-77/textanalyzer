@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test11_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  82
+Characters (no spaces):    67
+Alphabetic Words:          16
+Numeric Tokens:            0
+Sentences:                 3
+Avg. Sentence Length:      5.33 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       23
+Flesch Reading Ease:       79.81 / 100 (Fairly Easy)
+Flesch-Kincaid Grade:      3.45
+Unique Words:              12
+Vocabulary Richness (TTR): 75.00%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 table (2), simple (2), little (1), cable (1), made (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          None
+Negative Signals:          None
+Net Sentiment Score:       +0 (NEUTRAL)

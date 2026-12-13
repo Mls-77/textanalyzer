@@ -1,0 +1,27 @@
+# Negative sentiment words
+angry
+awful
+bad
+boring
+broken
+confusing
+difficult
+disappointing
+disappointed
+dirty
+hate
+hated
+horrible
+poor
+rude
+slow
+sad
+terrible
+ugly
+unhappy
+useless
+waste
+worried
+worse
+worst
+wrong

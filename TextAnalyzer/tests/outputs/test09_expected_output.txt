@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test09_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  145
+Characters (no spaces):    117
+Alphabetic Words:          29
+Numeric Tokens:            0
+Sentences:                 4
+Avg. Sentence Length:      7.25 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       36
+Flesch Reading Ease:       94.46 / 100 (Very Easy)
+Flesch-Kincaid Grade:      1.89
+Unique Words:              15
+Vocabulary Richness (TTR): 51.72%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 fox (5), quick (4), brown (4), jumps (1), over (1)
+Top 2-Grams:               "quick brown" (4), "brown fox" (4), "the quick" (3)
+Top 3-Grams:               "quick brown fox" (4), "the quick brown" (3)
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          "happy" (+1)
+Negative Signals:          None
+Net Sentiment Score:       +1 (POSITIVE)

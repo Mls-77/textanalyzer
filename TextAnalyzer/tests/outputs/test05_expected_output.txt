@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test05_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  106
+Characters (no spaces):    85
+Alphabetic Words:          16
+Numeric Tokens:            6 (2.5, 3.75, 3.14159, 1,000, 4.5, 4.2)
+Sentences:                 3
+Avg. Sentence Length:      5.33 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       19
+Flesch Reading Ease:       100.96 / 100 (Very Easy)
+Flesch-Kincaid Grade:      0.50
+Unique Words:              13
+Vocabulary Richness (TTR): 81.25%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 price (1), rose (1), dollars (1), pi (1), total (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          None
+Negative Signals:          None
+Net Sentiment Score:       +0 (NEUTRAL)

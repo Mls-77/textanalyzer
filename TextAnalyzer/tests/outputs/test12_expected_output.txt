@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Source File: test12_input.txt
+
+--- 1. STRUCTURAL METRICS ---
+Characters (with spaces):  303
+Characters (no spaces):    250
+Alphabetic Words:          55
+Numeric Tokens:            1 (899.99)
+Sentences:                 7
+Avg. Sentence Length:      7.86 words
+
+--- 2. READABILITY & VOCABULARY ---
+Estimated Syllables:       75
+Flesch Reading Ease:       83.50 / 100 (Easy)
+Flesch-Kincaid Grade:      3.57
+Unique Words:              38
+Vocabulary Richness (TTR): 69.09%
+
+--- 3. TOP KEYWORDS & PHRASES (EXCLUDING STOP-WORDS) ---
+Top Words:                 laptop (2), bought (1), last (1), week (1), screen (1)
+Top 2-Grams:               None
+Top 3-Grams:               None
+
+--- 4. SENTIMENT & TONE ANALYSIS ---
+Positive Signals:          "beautiful" (+1), "excellent" (+1), "fast" (+1), "good" (+1), "recommend" (+1)
+Negative Signals:          "broken" (-1), "not perfect" (-1, negated)
+Net Sentiment Score:       +3 (POSITIVE)
