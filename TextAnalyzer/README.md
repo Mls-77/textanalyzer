@@ -10,7 +10,7 @@ vocabulary richness, top keywords and repeated phrases (n-grams), and negation-a
 ## Links
 
 - **Presentation:** https://canva.link/8as29vhu3yh90x8
-- **Video demo (20 min):** _paste link here_
+- **Video demo (20 min):** https://rutube.ru/video/private/92e295a3a96641be9f35c5e7e0c34be4/?p=I_tTm9jN6a8rhtaGVtldLg
 
 ## Project structure
 
